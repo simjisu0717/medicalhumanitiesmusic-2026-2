@@ -1,4 +1,4 @@
----
+<img width="2400" height="1792" alt="Gemini_Generated_Image_99ikro99ikro99ik (1)" src="https://github.com/user-attachments/assets/ff51bd87-8934-47bf-a4f0-29c358951ee6" />---
 Title: The Greatest Showman
 Year: 2017
 Genre: Film
@@ -11,6 +11,9 @@ ICD: 5B11
 # The Greatest Showman
 
 In *The Greatest Showman* (2017), Lettie and her fellow performers sing “This Is Me” after Barnum refuses to let them enter a reception. Written by Benj Pasek (b. 1985) and Justin Paul (b. 1985), the song allows characters who face discrimination because of their bodily differences to assert their dignity rather than hide themselves. As a single voice grows into a chorus, individual hurt becomes an expression of solidarity. Instead of presenting bodily differences, including short stature, as problems to overcome or correct, the music challenges the social attitudes that make those differences a source of shame. I felt that the song presents the performers as people speaking for themselves rather than as objects of pity.
+
+<img width="2400" height="1792" alt="Gemini_Generated_Image_99ikro99ikro99ik" src="https://github.com/user-attachments/assets/9ad48602-c140-4bec-9c6b-56a370315e87" />
+
 
 # 위대한 쇼맨
 
